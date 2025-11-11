@@ -18,10 +18,8 @@ O site foi criado para apresentar artigos, notícias e conteúdos educativos que
 ## 💡 Funcionalidades
 
 - 📄 Página inicial com introdução sobre o tema;  
-- 📰 Seção de artigos explicativos e atualizados;  
 - 📸 Galeria de imagens de áreas protegidas;  
 - 📚 Links e referências para estudos complementares;  
-- 🌍 Design responsivo e amigável, adaptado para dispositivos móveis.
 
 ---
 
